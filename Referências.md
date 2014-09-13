@@ -2,6 +2,8 @@ Conjunto variado de materiais com mais informações sobre os assuntos do curso.
 
 ### Livros
 
+Os livros desta bibliografia estão divididos em dois grupos: os que temos na biblioteca da FIAP e os que não temos ou são em inglês (**extras**).
+
 #### Na biblioteca da FIAP
 
 AZEVEDO, E. (ED.). **Desenvolvimento de jogos 3D e aplicações em realidade virtual.** Rio de Janeiro: Elsevier, 2005.
