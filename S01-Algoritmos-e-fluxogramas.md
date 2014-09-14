@@ -1,3 +1,5 @@
+Nesta semana vamos discutir o que são computadores, seu funcionamento, como são criados programas de computador, o que são [algoritmos](#algoritmos) e [fluxogramas](#fluxogramas) e como podemos usá-los para pensar sobre e fazer videogames.
+
 # VAMOS FAZER VIDEOGAMES!!!
 
 #### Mas... o que é um videogame?
