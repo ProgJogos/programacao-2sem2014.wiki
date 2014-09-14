@@ -9,6 +9,7 @@ Um videogame pode ser definido pelas suas características  internas, como siste
 Essa definição é cheia de buracos, como qualquer outra, e também deixa de lado toda a discussão de *o que é um jogo* (para uma discussão mais profunda da questão, vale a pena olhar o [seguinte artigo](http://gamestudies.org/1401/articles/arjoranta)).
 
 ![Videogame impresso?](http://www.hackthings.com/wp-content/uploads/2013/07/choosatron.jpg)
+*Video game impresso? Este é o [Choosatron](http://choosatron.com/).*
 
 Então, para poder criar e entender melhor videogames, precisamos saber de qual dispositivo computacional estamos falando e seu funcionamento, assim como precisamos saber como o jogo se relaciona com ele. Podemos falar de celulares, calculadoras, jogos de computador, consoles: todos são dispositivos computacionais. Para simplificar, vamos chamá-los todos de **computadores** por enquanto.
 
@@ -20,8 +21,8 @@ Computadores são dispositivos complexos e diversos (a lista no parágrafo anter
 + **Memória** : Lugar onde dados são guardados, antes, durante e depois de serem processados. Existem formas de memória rápidas (ex. *RAM*), médias (ex. *discos rígidos*) ou removíveis (ex. *pendrives*).
 + **Entrada e saída** : Existem múltiplas tecnologias e métodos para dar informação para o computador (**entrada**) ou receber de volta novas informações (**saída**). Podemos pensar no uso do computador em termos de uma interação mediada por interfaces: existe todo um campo de estudo em torno dessa ideia, a [interação humano-computador](http://pt.wikipedia.org/wiki/Intera%C3%A7%C3%A3o_humano-computador), que pensa nessa relação como uma forma de comunicação.
 
-![Teclado!](http://i.ytimg.com/vi/vbDFXEyPizQ/maxresdefault.jpg)
-*Entrade de dados por teclado.*
+![Teclado!](http://o.aolcdn.com/hss/storage/adam/b2985b0a13dcfbfd23f9f928ae6d08a6/can100p.gif)
+*Entrada de dados por teclado em [Canabalt 100](http://joon.be/portfolio/canabalt-100/).*
 
 #### O que é um programa de computador?
 
