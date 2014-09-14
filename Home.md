@@ -3,11 +3,12 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ### Praticidades
 
 + [Cronograma](https://docs.google.com/spreadsheets/d/1ISKAkk6QPqUToDnk0pAbFPE59kWy-emZ-StCmHJ9bDI/pubhtml?gid=992895742&single=true)
-+ [[Avaliação]]
++ [Avaliação]
 
 ### Aulas
 
 + [[S01 Algoritmos e fluxogramas]]
++ [[Introdução ao curso]]
 
 ### Saiba mais
 
