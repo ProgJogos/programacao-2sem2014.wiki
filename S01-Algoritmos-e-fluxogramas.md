@@ -8,6 +8,8 @@ Um videogame pode ser definido pelas suas características  internas, como siste
 
 Essa definição é cheia de buracos, como qualquer outra, e também deixa de lado toda a discussão de *o que é um jogo* (para uma discussão mais profunda da questão, vale a pena olhar o [seguinte artigo](http://gamestudies.org/1401/articles/arjoranta)).
 
+![Videogame impresso?](http://www.hackthings.com/wp-content/uploads/2013/07/choosatron.jpg)
+
 Então, para poder criar e entender melhor videogames, precisamos saber de qual dispositivo computacional estamos falando e seu funcionamento, assim como precisamos saber como o jogo se relaciona com ele. Podemos falar de celulares, calculadoras, jogos de computador, consoles: todos são dispositivos computacionais. Para simplificar, vamos chamá-los todos de **computadores** por enquanto.
 
 #### Como funciona um [computador](http://pt.wikipedia.org/wiki/Computador)?
@@ -17,6 +19,9 @@ Computadores são dispositivos complexos e diversos (a lista no parágrafo anter
 + **Processamento** : É uma das partes principais do hardware do computador e é responsável pelos cálculos, execução de tarefas e processamento de dados. é composto basicamente de duas partes, a primeira realizando operações lógicas e aritméticas e outra que cuida de controlar qual operação deve ser realizada e onde pegar e guardar os dados.
 + **Memória** : Lugar onde dados são guardados, antes, durante e depois de serem processados. Existem formas de memória rápidas (ex. *RAM*), médias (ex. *discos rígidos*) ou removíveis (ex. *pendrives*).
 + **Entrada e saída** : Existem múltiplas tecnologias e métodos para dar informação para o computador (**entrada**) ou receber de volta novas informações (**saída**). Podemos pensar no uso do computador em termos de uma interação mediada por interfaces: existe todo um campo de estudo em torno dessa ideia, a [interação humano-computador](http://pt.wikipedia.org/wiki/Intera%C3%A7%C3%A3o_humano-computador), que pensa nessa relação como uma forma de comunicação.
+
+![Teclado!](http://i.ytimg.com/vi/vbDFXEyPizQ/maxresdefault.jpg)
+*Entrade de dados por teclado.*
 
 #### O que é um programa de computador?
 
@@ -50,7 +55,7 @@ Mais conteúdo em breve.
 
 Um [fluxograma](http://pt.wikipedia.org/wiki/Fluxograma) é um tipo de diagrama que representa o passo-a-passo de um processo, ou seja, de um algoritmo. Não é melhor ou pior que outras formas possíveis de representar um algoritmo, mas ajuda a compreensão de problemas por ser uma representação visual e flexível.
 
-#### Funconamento
+#### Funcionamento
 
 Mais conteúdo em breve.
 
@@ -64,6 +69,4 @@ Mais adiante, vamos estudar como transformar o fluxograma em código textual, pa
 
 Rascunhos
 
-S01	Algoritmos	Programação e jogos: regras, fluxo, experiência.
-Fluxogramas: blocos básicos e pensando lógica fora do computador.	3	Fluxogramas
-S01	Algoritmos	Pensando em sistemas digitais. Decisão, informação, organização. Exercícios: descrição de jogos clássicos.
+Programação e jogos: regras, fluxo, experiência. Fluxogramas: blocos básicos e pensando lógica fora do computador. Pensando em sistemas digitais. Decisão, informação, organização. Exercícios: descrição de jogos clássicos.
