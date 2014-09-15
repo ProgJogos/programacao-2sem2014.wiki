@@ -34,45 +34,81 @@ Para criar programas precisamos definir instruções para o computador sobre com
 
 ##### Código
 
-Escrevemos as instruções para o computador usando linguagens legíveis para nós, chamadas **linguagens de programação**. Assim como existem inúmeros idiomas para mediar a comunicalção entre pessoas, existem inúmeras linguagens de programação usadas para os mais diversos fins. 
+Escrevemos as instruções para o computador usando linguagens legíveis para nós, chamadas **linguagens de programação**. Assim como existem inúmeros idiomas para mediar a comunicação entre pessoas, existem inúmeras linguagens de programação usadas para os mais diversos fins. Cada uma favorece algumas estruturas de organização e tem funcionalidades específicas. 
 
 ##### Compilação
 
-Em breve.
+Os códigos textuais são compilados, ou seja, traduzidos para uma linguagem que o computador consegue entender. Esse processo é realizado por uma camada intermediária de software chamada **compilador**. Cada tipo de dispositivo computacional e cada linguagem precisa de compiladores próprios, já que o compilador tem que entender os dois lados da tradução.
 
 ##### Execução
 
-Em breve.
+Durante a execução de um programa, as instruções em **linguagem de máquina** criadas pelo compilador são efetuadas passo-a-passo pelo computador. Esse processo envolve os diversos componentes: entrada/saída de dados, memória e processador. Antigamente, essa execuçao seguia um único fluxo, ou seja, tinha apenas um caminho através das instruções da máquina. No entanto, com o desenvolvimento de processadores em paralelo, mais de uma instrução pode ser processa ao mesmo tempo (daí a vantagem de performance em processadores *dual core* ou *quad core*).
 
 ---
-### Algoritmos
+### Algoritmos e fluxogramas
 
 #### [Slides](https://docs.google.com/presentation/d/1Nu651Z1Br7VJHJYLJC_OzMDv3TSuKm1Hp0Ep--xzIVw/pub?start=false&loop=false&delayms=60000)
 
-Mais conteúdo em breve.
+O código que usamos para representar um processo ou comportamento que queremos que um computador realize tem uma determinada estrutura. Isso é necessário para que seja viável a tradução dessas instruções para linguagem de máquina. Essa estrutura varia de linguagem para linguagem, mas podemos chamar seu fundamento lógico de [**algoritmo**](http://pt.wikipedia.org/wiki/Algoritmo).
+
+> Um algoritmo é uma sequência finita de instruções bem definidas e não ambíguas, cada uma das quais pode ser executada mecanicamente em um período de tempo finito e com uma quantidade de esforço finita. O conceito de algoritmo é frequentemente ilustrado pelo exemplo de uma receita culinária, embora muitos algoritmos sejam mais complexos. - [Wikipédia](http://pt.wikipedia.org/wiki/Algoritmo).
+
+Abaixo, um exemplo de algoritmo escrito em *pseudo-código* e depois na forma de [*fluxograma*](#fluxogramas).
+
+```
+Algoritmo "SomarDoisValores";
+variável:
+    SOMA,A,B: inteiro;
+inicio
+    Escreva("Digite um numero: ");
+    Leia(A);
+    escreva("Digite outro numero: ");
+    leia(B);
+    SOMA ← A + B;
+    escreva(SOMA);
+fim.
+```
+
+![Fluxograma : SomarDoisValores](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo1.png)
+
+Quando criamos algoritmos (ou programamos computadores), estamos descrevendo a resolução de um problema ou a execução de um processo. É importante sempre pensar em *como representar problemas grandes em partes menores*, as quais podemos resolver com instruções simples e não-ambíguas. Os conceitos mais importantes para alcançar esse objetivo são as noções de **sequência**, **decisão** e **repetição**. Cada uma delas está explicada em mais detalhes abaixo.
+ 
++ **Sequência** : Cada instrução é executada em sequência, ou seja, a ordem importa. Cada instrução só "sabe" do estado atual de informações do processo. Ex. *Abrir a porta > Sair* vai funcionar, enquanto *Sair > Abrir a porta* não vai.
+ 
++ **Decisão** : Uma decisão permite prever uma condição do algoritmo e garantir que apenas instruções adequadas sejam executadas. Ela funciona com a ideia de **verdadeiro** se as condições previstas existirem ou **falso** se não. Ex. *Se a porta estiver destrancada > Abrir a porta*.
+
++ **Repetição** : Um dos grandes poderes dos computadores é não cansarem de repetir a mesma tarefa. Com isso, podemos repetir instruções até que uma condição seja alcançada ou enquanto algo for verdadeiro. Ex. *Enquanto a porta estiver trancada > Gire a chave*.
 
 ---
 ### Fluxogramas
 
-Um [fluxograma](http://pt.wikipedia.org/wiki/Fluxograma) é um tipo de diagrama que representa o passo-a-passo de um processo, ou seja, de um algoritmo. Não é melhor ou pior que outras formas possíveis de representar um algoritmo, mas ajuda a compreensão de problemas por ser uma representação visual e flexível.
+Um [fluxograma](http://pt.wikipedia.org/wiki/Fluxograma) é um tipo de diagrama que representa o passo-a-passo de um processo, ou seja, pode representar um algoritmo. Não é melhor ou pior que outras formas, mas ajuda a compreensão de problemas por ser uma representação visual e flexível.
 
-#### Funcionamento
-
-Mais conteúdo em breve.
+A ordem de leitura de um fluxograma é bastante importante, já que ela imita o fluxo de execução do mesmo, ou seja, a forma com que um computador executaria as instruções representadas. Começa-se pelo início ou cabeçalho e segue-se a sequência de flechas, realizando cada operação baseado no estado atual das informações.
 
 #### Blocos básicos
 
-Mais conteúdo em breve.
+No diagrama abaixo você encontra exemplos dos tipos mais importantes de blocos.
 
-Mais adiante, vamos estudar como transformar um fluxograma em código textual, para ser executado pela Unity. Algumas dicas podem ser vistas [aqui](https://docs.google.com/document/d/1yaYXRT9cBx9sRVOyrtCTEWAUW3GDzudVG18w_FdteQg/pub) (mas no caso são para Javascript, uma outra linguagem de programação).
+![Exemplo de fluxograma](https://dl.dropboxusercontent.com/u/18325132/IMGS/Exemplo%20de%20fluxograma.svg)
+
++ **Blocos de início / processo** : Indicam a execução de um processo, seja o definido no rpesente fluxograma ou outro externo.
++ **Operações** : Indicam operações básicas a serem executadas.
++ **Decisão** (condição) : Define uma expressão que define uma condição verdadeira ou falsa. Se a expressão for verdadeira, o fluxo segue por uma das bifurcações, se for falsa, a outra.
++ **Repetição** : As instruções dentro da estrutura vão se repetir enquanto a condição de repetição for verdadeira.
++ **Fim** : Bloco terminador do diagrama.
+
+Mais adiante na disciplina, vamos estudar como transformar um fluxograma em código textual, para ser executado pela Unity. Algumas dicas podem ser vistas [aqui](https://docs.google.com/document/d/1yaYXRT9cBx9sRVOyrtCTEWAUW3GDzudVG18w_FdteQg/pub) (mas no caso são para Javascript, uma outra linguagem de programação).
 
 ---
 ### E os videogames?
 
 Ok, falamos bastante sobre como programas de computador funcionam e são criados e também sobre como representar esse programas de forma esquemática. Agora, como aplicamos isso à criação de videogames?
 
+
+
 ---
 
 Rascunhos
 
-Programação e jogos: regras, fluxo, experiência. Fluxogramas: blocos básicos e pensando lógica fora do computador. Pensando em sistemas digitais. Decisão, informação, organização. Exercícios: descrição de jogos clássicos.
+Pensando em sistemas digitais. Decisão, informação, organização. Exercícios: descrição de jogos clássicos.
