@@ -45,7 +45,7 @@ Os códigos textuais são compilados, ou seja, traduzidos para uma linguagem que
 Durante a execução de um programa, as instruções em **linguagem de máquina** criadas pelo compilador são efetuadas passo-a-passo pelo computador. Esse processo envolve os diversos componentes: entrada/saída de dados, memória e processador. Antigamente, essa execuçao seguia um único fluxo, ou seja, tinha apenas um caminho através das instruções da máquina. No entanto, com o desenvolvimento de processadores em paralelo, mais de uma instrução pode ser processa ao mesmo tempo (daí a vantagem de performance em processadores *dual core* ou *quad core*).
 
 ---
-### Algoritmo
+### Algoritmos
 
 #### [Slides](https://docs.google.com/presentation/d/1Nu651Z1Br7VJHJYLJC_OzMDv3TSuKm1Hp0Ep--xzIVw/pub?start=false&loop=false&delayms=60000)
 
