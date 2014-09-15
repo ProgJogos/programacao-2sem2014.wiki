@@ -1,4 +1,4 @@
-Nesta semana vamos discutir o que são computadores, seu [funcionamento](#como-funciona-um-computador), o que são [programas de computador](#o-que-%C3%A9-um-programa-de-computador), [algoritmos](#algoritmos) e [fluxogramas](#fluxogramas) e como podemos [usá-los para pensar sobre e fazer videogames](#e-os-videogames).
+Nesta semana vamos discutir o que são videogames e computadores, seu [funcionamento](#como-funciona-um-computador), o que são [programas de computador](#o-que-%C3%A9-um-programa-de-computador), [algoritmos](#algoritmos) e [fluxogramas](#fluxogramas) e como podemos [usá-los para pensar sobre e fazer videogames](#e-os-videogames).
 
 # VAMOS FAZER VIDEOGAMES!!!
 
@@ -32,8 +32,6 @@ Para organizar e aproveitar as relações entre esses componentes dos computador
 
 Para criar programas precisamos definir instruções para o computador sobre como ele deve tratar determinados dados e que operações realziar. Essa definição é, muitas vezes, definida em **código**, depois **compilada** e finalmente **executada**.
 
-    Código -> Compilação -> Execução
-
 ##### Código
 
 Escrevemos as instruções para o computador usando linguagens legíveis para nós, chamadas **linguagens de programação**. Assim como existem inúmeros idiomas para mediar a comunicalção entre pessoas, existem inúmeras linguagens de programação usadas para os mais diversos fins. 
@@ -66,7 +64,7 @@ Mais conteúdo em breve.
 
 Mais conteúdo em breve.
 
-Mais adiante, vamos estudar como transformar o fluxograma em código textual, para ser executado pela Unity. Algumas dicas podem ser vistas [aqui](https://docs.google.com/document/d/1yaYXRT9cBx9sRVOyrtCTEWAUW3GDzudVG18w_FdteQg/pub) (mas no caso são para Javascript, uma outra linguagem de programação).
+Mais adiante, vamos estudar como transformar um fluxograma em código textual, para ser executado pela Unity. Algumas dicas podem ser vistas [aqui](https://docs.google.com/document/d/1yaYXRT9cBx9sRVOyrtCTEWAUW3GDzudVG18w_FdteQg/pub) (mas no caso são para Javascript, uma outra linguagem de programação).
 
 ---
 ### E os videogames?
