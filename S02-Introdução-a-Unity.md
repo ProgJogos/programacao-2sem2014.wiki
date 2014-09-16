@@ -11,6 +11,6 @@ Conteúdo em breve.
 Conteúdo em breve.
 
 ---
-### Linguagem C#
+### Linguagem ```C#```
 
 Conteúdo em breve.
