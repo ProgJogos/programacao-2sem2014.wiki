@@ -105,10 +105,54 @@ Mais adiante na disciplina, vamos estudar como transformar um fluxograma em cód
 
 Ok, falamos bastante sobre como programas de computador funcionam e são criados e também sobre como representar esse programas de forma esquemática. Agora, como aplicamos isso à criação de videogames?
 
+Jogos são compostos de sistemas interconectados, inscritos nas regras e nos conhecimentos dos jogadores. Existem regras explícitas (ex. *rolar o dado e andar X casas*) e implícitas (ex. *não jogar os dados nos outros jogadores*), que são, em alguma medida, um pouco flexíveis. Computadores, no entanto, dependem de instruções claras, rígidas e bem-definidas. Programar jogos, de certa forma, é um processo de definir um jogo em termos compreensíveis para um computador.
 
+Uma tarefa importante desse processo é transformar instruções complexas (e desconhecidas pelo computador) em instruções menores, discretas. Esse é um processo diverso, mas de forma resumida segue o seguinte fluxo:
 
----
+1. Preparar uma descrição curta das principais regras, objetos e ações do jogo. Pode ter a forma de uma descrição breve de uma partida do jogo em questão.
+2. Para cada objeto importante para a jogabilidade do jogo, descrever suas principais características, informações relacionadas. 
+3. Depois, listar ações que cada objeto realiza ou pode realizar, assim como comportamentos que apresenta. É importante nesse momento pensar a relação com outros objetos e como essses afetam o objeto em questão.
+4. Por último, preparar fluxogramas ou algoritmos para os principais comportamentos de cada objeto. Pode ser mais de um fluxograma se necessário, o objetivo é descrever nesses fluxogramas o passo-a-passo para cada ação e comportamento do objeto.
 
-Rascunhos
+### Exemplo: Breakout
 
-Pensando em sistemas digitais. Decisão, informação, organização. Exercícios: descrição de jogos clássicos.
+![Screenshot de Brakout](http://www.inkwallpaper.com/wp-content/uploads/2014/07/atari_breakout_background_photo.jpg)
+
+O jogador controla uma raquete retangular que rebate uma bola em direção a um conjunto de blocos. Quando a bola bate em um bloco, ela o destrói. O objetivo do jogo é destruir todos os blocos sem deixar a bola cair abaixo da raquete do jogador.
+
+#### Objetos
+
+##### Raquete
+
+Mais larga que alta, move-se em velocidade constante na parte de baixo da tela, somente na horizontal. Ela colide com com as paredes e com a bola, mas não sofre nenhum tipo de dano ou alteração no movimento. Guarda informações sobre: velocidade, direção, vidas.
+
+##### Bola
+
+Está sempre em movimento, colidindo com as paredes, a raquete e os blocos. A bola some quando vai para uma posição mais baixa que a raquete, fazendo o jogador perder uma vida e voltando depois para sua posição inicial. Quando colide com a parte de cima de um objeto (seja bloco ou raquete), muda sua velocidade vertical para o sentido contrário. Quando toca a lateral de um objeto, espelha sua velocidade horizontal. Guarda: velocidade, direção.
+
+##### Blocos
+
+Blocos são retângulos de cores variadas, em grande número pela fase. Quando são tocados pela bola, desaparecem e acrescentam pontos ao jogador.
+
+##### Paredes
+
+As paredes são retângulos que colidem com a raquete e a bola. Ficam sempre estáticos e estão em 3 lugares da fase, ao longo de suas bordas: no teto e nas duas laterais.
+
+#### Ações por objeto
+
+##### Raquete
+
++ *Movimento* : o movimento é apenas lateral, em velocidade constante no sentido em que o input (teclas direcionais ou WASD) do jogador apontar.
++ *Colisão* : quando a raquete colide com a parede, ela pára o movimento naquela direção.
++ *Morrer* : quando a bola passa da raquete, o jogador perde uma vida e a raquete volta para sua posição inicial.
+
+##### Bola
+
++ *Movimento* : a bola sempre anda em diagonais de 45º, começando no centro inferior da tela e partindo na diagonal +x/+y. 
++ *Colisão com raquete* : nesse caso, a bola sempre inverte sua velocidad em y para positivo. Sua velocidade em x pode ser invertida, se a bola bater na metade mais próxima da raquete, ou não.
++ *Colisão com blocos e parede* : se a colisão for lateral, a velocidade em x da bola é invertida e a sua velocidade em y é mantida. Se a colisão for vertical, a coponente em y é invertida e a em x se mantém.
++ *Cair no chão* : se a bola passar da raquete, ou seja, ficar mais baixa que ela, a bola desaparece, o jogador morre e a fase se reinicia com a bola, os blocos recuperados e a raquete em suas posições iniciais.
+
+##### Blocos
+
++ *Morrer* : blocos são estáticos, até quando a bola colide com eles e eles desaparecem, somando pontos ao jogador. Se todos os blocos forem destruídos, a fase acaba e uma nova configuração de blocos se apresenta. Se o jogador morrer, eles retornam à sua configuração inicial naquela fase. 
