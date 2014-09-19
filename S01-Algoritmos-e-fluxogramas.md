@@ -18,7 +18,7 @@ Então, para poder criar e entender melhor videogames, precisamos saber de qual 
 
 Computadores são dispositivos complexos e diversos (a lista no parágrafo anterior já dá uma ideia, mas é bem mais do que isso). No entanto, existem similaridades entre muitos deles. Abaixo está uma listagem e descrição genérica de algumas dessas características:
 
-+ **Processamento** : É uma das partes principais do hardware do computador e é responsável pelos cálculos, execução de tarefas e processamento de dados. é composto basicamente de duas partes, a primeira realizando operações lógicas e aritméticas e outra que cuida de controlar qual operação deve ser realizada e onde pegar e guardar os dados.
++ **Processamento** : É uma das partes principais do hardware do computador e é responsável pelos cálculos, execução de tarefas e processamento de dados. É composto basicamente de duas partes, a primeira realizando operações lógicas e aritméticas e outra que cuida de controlar qual operação deve ser realizada a seguir e onde pegar e guardar os dados.
 + **Memória** : Lugar onde dados são guardados, antes, durante e depois de serem processados. Existem formas de memória rápidas (ex. *RAM*), médias (ex. *discos rígidos*) ou removíveis (ex. *pendrives*).
 + **Entrada e saída** : Existem múltiplas tecnologias e métodos para dar informação para o computador (**entrada**) ou receber de volta novas informações (**saída**). Podemos pensar no uso do computador em termos de uma interação mediada por interfaces: existe todo um campo de estudo em torno dessa ideia, a [interação humano-computador](http://pt.wikipedia.org/wiki/Intera%C3%A7%C3%A3o_humano-computador), que pensa nessa relação como uma forma de comunicação.
 
@@ -29,7 +29,7 @@ Computadores são dispositivos complexos e diversos (a lista no parágrafo anter
 
 Para organizar e aproveitar as relações entre esses componentes dos computadores, criamos programas ou [softwares](http://pt.wikipedia.org/wiki/Software). Programas buscam que o computador tenha um determinado comportamento, seja esse uma operação de suporte (ex. *sistemas operacionais*) ou uma forma de aplicação (ex. *editor de texto, videogame*).
 
-Para criar programas precisamos definir instruções para o computador sobre como ele deve tratar determinados dados e que operações realizar. Essa definição é, muitas vezes, definida em **código**, depois **compilada** e finalmente **executada**.
+Para criar programas precisamos definir instruções para o computador sobre como tratar determinados dados e que operações realizar. Essa definição é, muitas vezes, realizada em **código**, depois **compilada** e finalmente **executada**.
 
 #### Código
 
@@ -41,7 +41,7 @@ Os códigos textuais são compilados, ou seja, traduzidos para uma linguagem que
 
 #### Execução
 
-Durante a execução de um programa, as instruções em **linguagem de máquina** criadas pelo compilador são efetuadas passo-a-passo pelo computador. Esse processo envolve os diversos componentes: entrada/saída de dados, memória e processador. Antigamente, essa execuçao seguia um único fluxo, ou seja, tinha apenas um caminho através das instruções da máquina. No entanto, com o desenvolvimento de processadores em paralelo, mais de uma instrução pode ser processa ao mesmo tempo (daí a vantagem de performance em processadores *dual core* ou *quad core*).
+Durante a execução de um programa, as instruções em **linguagem de máquina** criadas pelo compilador são efetuadas passo-a-passo pelo computador. Esse processo envolve os diversos componentes: entrada/saída de dados, memória e processador. Antigamente, essa execução seguia um único fluxo, ou seja, tinha apenas um caminho através das instruções da máquina. No entanto, com o desenvolvimento de processadores em paralelo, mais de uma instrução pode ser processa ao mesmo tempo (daí a vantagem de performance em processadores *dual core* ou *quad core*).
 
 ## Algoritmos
 
