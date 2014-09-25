@@ -5,7 +5,7 @@ Nesta página você encontra alguns links para ir conhecendo e desenvolvendo em 
 Essas referências são mantidas pela própria empresa criadora da Unity e estão em sua maioria em inglês.
 
 * [Website oficial](http://unity3d.com)
-* [Link para download da Unity](http://unity3d.com/unity/download) - **Importante**: baixem a versão 4.3.4, para evitar problemas de incompatibilidade.
+* [Link para download da Unity](http://unity3d.com/unity/beta/4.6) - **Importante**: baixem a versão 4.6, para evitar problemas de incompatibilidade.
 * [Manual oficial da Unity](http://docs.unity3d.com/Manual/), com guias sobre diversos aspectos da ferramenta.
 * [Referência de programação em Unity](http://docs.unity3d.com/ScriptReference/), com explicações sobre as classes e biblioteca de código já disponível na Unity.
 * [Tutoriais oficiais](http://unity3d.com/learn/tutorials/modules) de alta qualidade, divididos em tópicos bem focados e sintéticos, com o código legível em C# e JavaScript.
