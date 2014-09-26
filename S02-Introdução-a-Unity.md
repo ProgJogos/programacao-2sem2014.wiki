@@ -47,6 +47,8 @@ Já o botão de `Pivot / Center` troca a âncora em que as ferramentas se atrela
 
 Finalmente, os botões ao centro controlam a execução da cena, podendo iniciar, pausar ou avançar frame a frame a execução.
 
+### Painéis
+
 #### Hierarquia (Hierarchy)
 
 > A janela Hierarchy exibe todos os elementos da cena que encontram‐se na cena que se está editando. Além disso, nessa janela podemos organizar e visualizar a hierarquia de composição entre os vários objetos que compõem a cena. (Passos et al., 2009)
@@ -77,17 +79,27 @@ a possibilitar que os parâmetros dos vários elementos possam ser ajustados par
 experimentação. Lembramos que o ajuste desses parâmetros não necessitam que a simulação
 esteja paralisada, podendo ser alterados inclusive enquanto a simulação esteja em execução. (Passos et al., 2009)
 
----
-### MonoDevelop
+## MonoDevelop
 
-Conteúdo em breve.
+É a [IDE (ambiente de desenvolvimento integrado)](http://pt.wikipedia.org/wiki/Ambiente_de_Desenvolvimento_Integrado) que vem junto com o download do editor visual da Unity (e cujo uso é opcional). De forma resumida, é um editor de código-fonte que tem uma série de funcionalidades extras que facilitam o desenvolvimento.
 
----
-### Linguagem ```C#```
++ Auto-completar
++ Visão de projeto
++ Sintaxe destacada
++ Integração com o editor
++ Debugging (ou execução passo-a-passo)
 
-Conteúdo em breve.
+## Linguagem ```C#```
+
+O ```C#``` surgiu no início dos anos 2000 como uma alternativa da Microsoft à linguagem Java. Ela incorpora uma série de aspectos modernos de programação que a tornam uma boa escolha para o aprendizado. Alguns desses aspectos estão listados abaixo.
+
++ É uma linguagem compilada.
++ É uma linguagem gerenciada.
++ Utiliza tipos fortes.
++ É uma linguagem funcional.
++ É orientada a objetos.
 
 ---
 ### Referências
 
-* Passos, Erick, et al.**Tutorial: Desenvolvimento de Jogos com Unity 3D.** 2009. [Disponível aqui](https://unisalesianogames.files.wordpress.com/2011/08/tutorialunity.pdf).
+> Passos, Erick, et al.**Tutorial: Desenvolvimento de Jogos com Unity 3D.** 2009. [Disponível aqui](https://unisalesianogames.files.wordpress.com/2011/08/tutorialunity.pdf).
