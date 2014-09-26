@@ -37,3 +37,5 @@ LAMPTON, C. **Voando além da imaginação.** São Paulo: Berkeley, 1995.
 MADHAV, S. **Game Programming Algorithms and Techniques: A Platform-Agnostic Approach.** 1 edition ed. Indianapolis, IN: Addison-Wesley Professional, 2013.
 
 VASCONCELOS, F. C. DE; LIMA, M. O. C. DE. **O mundo dos jogos.** São Paulo: Cone, 1985.
+
+[Link para livro sobre Unity 3D](http://www.amazon.com/Introduction-Game-Design-Prototyping-Development/dp/0321933168).
