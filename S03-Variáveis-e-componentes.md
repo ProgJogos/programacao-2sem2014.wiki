@@ -68,7 +68,7 @@ float intencaoDeVoto = 37.8f;
 
 Este tipo de variável guarda textos, ou seja, sequências de caracteres. Podemos acessar `string`s inteiras ou então posições específicas, separando símbolos e letras. Confira no exemplo abaixo.
 
-```unity
+```c#
 // declaracao seguida de inicializacao
 string nomePersonagem;
 nomePersonagem = "Mazzaropi";
@@ -80,25 +80,107 @@ print (nomePersonagem[0]); // escreve M na tela
 
 ### Tipos de dados da Unity
 
-#### `Vector3`
+Os tipos de dados acima são parte da própria linguagem `C#`. Abaixo, vamos conhecer alguns tipos de dados criados especificamente pela Unity para facilitar o desenvolvimento de jogos. 
 
-#### `Color`
+Muitas dessas classes têm funções e propriedades *de instância*, que dependem e alteram as informações de uma instância daquela classe apenas. Elas também têm o que chamamos de funções e propriedades de classe (ou *estáticas*), que estão atreladas à definiçãod a classe em si e podem ser acessadas diretamente, sem depender de instâncias prévias. Nos exemplos abaixo será possível ver essa distinção na prática.
+
+#### [`Vector3`](http://docs.unity3d.com/ScriptReference/Vector3.html)
+
+É basicamente a representação numérica de uma posição ou direção em um espaço tri-dimensaional. Consiste em três `float`s, x, y e z, além de uma série de propriedades e funções para facilitar a manipulação de vetores. Exemplo abaixo.
+
+```c#
+// declaracao seguida de inicializacao
+Vector3 posicao;
+posicao = new Vector3 (0f, 3f, 4f);
+
+// propriedades e funções de instância
+print (posicao.x) // escreve 0 na tela
+print (posicao.y) // escreve 3 na tela
+print (posicao.z) // escreve 4 na tela
+print (posicao.magnitude) // escreve 5 na tela
+print (posicao.Normalize()) // escreve (0, 0.6f, 0.8f)
+
+// propriedades e funções de classe / estaticas
+print (Vector3.zero);  // (0,0,0) 
+print (Vector3.one);  // (1,1,1)
+print (Vector3.right);  // (1,0,0)
+print (Vector3.up);  // (0,1,0)
+print (Vector3.forward);  // (0,0,1)
+Vector3.Cross (vetorA, vetorB); // calcula o produto vetorial entre dois vetores
+```
+
+#### [`Color`](http://docs.unity3d.com/ScriptReference/Color.html)
+
+É a representação numérica de uma cor no espaço RGB. Cores na tela do computador são representadas pelo seu valor em vermelho (r), verde (g) e azul (b). Um outro canal de informação, chamado de *alfa ou alpha*, é usado para representar transparência. Na Unity, os valores de cada um dos componentes são um `float` que varia de 0 a 1.
+
+```c#
+// cria nova cor. se alfa não for definido, será opaco
+Color verdeEscuro = new Color (0f, 0.25f, 0f);
+Color vermelhoEscuroTransparente = new Color (0.25f, 0f, 0f, 0.5f);
+
+// propriedades de instancia
+print (verdeEscuro.r); // escreve 0f
+print (verdeEscuro.g); // escreve 0.25f
+print (verdeEscuro.b); // escreve 0f
+print (verdeEscuro.a); // escreve 1f
+
+// propriedades de classe
+Color.red; // vermelho sólido (1, 0, 0, 1)
+Color.red; // verde sólido (0, 1, 0, 1)
+Color.red; // azul sólido (0, 0, 1, 1)
+Color.clear; // transparente total (0, 0, 0, 0)
+
+```
 
 #### `Quaternion`
 
+É uma estrutura bastante compelxa internamente, que serve apra representar rotações sem que ocorra o problema chamado de [trava gimbal](http://en.wikipedia.org/wiki/Gimbal_lock), em que um eixo "gruda" em outro e informação é perdida. Para definir rotações, dizemos quantos graus em cada eixo (x, y e z) formam essa rotação. No código, isso é feito através da propriedade `eulerAngles` e da função de classe `Quaternion.Euler()`.
+
+```c#
+// exemplo de definição de rotação
+Quaternion olharParaCima45Graus = Quaternion.Euler( -45f, 0f, 0f );
+``` 
+
 #### `Mathf`
+
+Esta classe é uma certa exceção em relação às classes anteriores. Ela é completamente estática e sua principal funcionalidade é dar acesso a uma grande biblioteca de funções matemáticas bastante úteis. Aqui estão alguns exemplos.
+
+```c#
+// todas as funcoes e propriedades sao estaticas
+Mathf.Sin( x); // Computes the sine of x Mathf.Cos( x); // .Tan(), .Asin(), .Acos(), & .Atan() are also available
+print( Mathf.PI); // 3.141593;
+Mathf.Min( 2, 3, 1 ); // 1, o menor de 3 números (float ou int) 
+Mathf.Max( 2, 3, 1 ); // 3, o maior de 3 números (float ou int) 
+Mathf.Round( 1.75f ); // 2, arredonda para inteiro mais próximo 
+Mathf.Ceil( 1.75f ); // 2, arredonda para cima Mathf.Floor( 1.75f ); // 1, arredonda para baixo
+``` 
 
 #### `GameObject`
 
+É a classe-base de todos os objetos em cenas da Unity. Tudo que você vê na tela é uma derivação desta classe. `GameObject` podem ter referências a vários **componentes**, incluindo todos descritos mais adiante. Abaixo estão alguns exemplos de variáveis e funções.
+
+```c#
+GameObject gObj = new GameObject("meuGO"); // cria um GO chamado meuObj 
+print (gObj.name); // meuGO, o nome do GameObject gObj 
+Transform trans = gObj.GetComponent<Transform >(); // trans será uma referência ao componente Transform do gObj
+Transform trans2 = gObj.transform; // um atalho para o mesmo Transform
+gObj.SetActive(false); // Desliga gObj, deixando-o invisível
+
+// funções de classe / estaticas
+GameObject.Find("meuGO"); // procura um GO pror nome e retorna uma referencia
+```
+
+O método `GetComponent<>()` é muito importante. Através dele, podemos acessar qualquer componente, inclusive os criados por nós, que estejam atrelados a esta instância de `GameObject`. O tipo do componente que queremos acessar é colocado entre a `<____>`, como no exemplo acima. 
+
 ## Componentes
 
-Além dos tipos de dados vistos acima, é interessante já ter uma ideia de quais tipos de componentes podemos utilziar na Unity. Esta é apenas uma primeira introdução e cada um destes componentes será explicado em mais detalhe adiante.
+Além dos tipos de dados vistos acima, é interessante já ter uma ideia de quais tipos de componentes podemos utilizar na Unity. Os componentes de um objeto podem ser visualizados no painel *Inspector* quando selecionamos esse objeto no painel *Hierarchy* ou na *Scene*. Esta é apenas uma primeira introdução e cada um destes componentes será explicado em mais detalhe adiante.
 
 ### Transform
 
 ![](http://docs.unity3d.com/uploads/Main/TransformExample1.png)
 
-Componente básico, presente em todo GameObject. Representa a posição, rotação e escala do objeto no mundo do jogo. Nele, encontramos métodos e propriedade ligados à existência do objeto no mundo do jogo. Pode ser usado como um "atalho" para o objeto no código. Veja a [documentação](http://docs.unity3d.com/ScriptReference/Transform.html) para saber mais
+Componente básico, presente em todo GameObject. Representa a posição (`Vector3`), rotação (`Quaternion`) e escala (`Vector3`) do objeto no mundo do jogo. Nele, encontramos métodos e propriedade ligados à existência do objeto no mundo do jogo. Pode ser usado como um "atalho" para o objeto no código. Veja a [documentação](http://docs.unity3d.com/ScriptReference/Transform.html) para saber mais
 
 ### Gráficos
 
@@ -118,3 +200,6 @@ Alguns exemplos de classes deste tipo são: [`BoxCollider`](http://docs.unity3d.
 
 Componente que regula a existência doo objeto dentro da simulação de física da Unity. Existe também em uma variante 2D ([`Rigidbody2D`]()). Contém métodos e propriedades como `AddForce` e `AddExplosionForce`, além de massa, velocidade e outros. É necessário para que objetos colidam com outros objetos de forma dinâmica e detectável no código. Saiba mais lendo a [documentação](http://docs.unity3d.com/Manual/RigidbodiesOverview.html).
 
+## Referências
+
+> Gibson, Jeremy (2014-07-04). Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#. Pearson Education. Kindle Edition. 

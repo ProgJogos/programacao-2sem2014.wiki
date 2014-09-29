@@ -3,9 +3,10 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-+ [[S02 Introdução a Unity]]
-+ [[S01 Algoritmos e fluxogramas]]
-+ [[Introdução ao curso]]
+#### [[S03 Variáveis e componentes]]
+##### [[S02 Introdução a Unity]]
+##### [[S01 Algoritmos e fluxogramas]]
+##### [[Introdução ao curso]]
 
 ---
 ### Praticidades
