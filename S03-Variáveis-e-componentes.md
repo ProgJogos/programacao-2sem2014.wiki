@@ -132,7 +132,7 @@ Color.clear; // transparente total (0, 0, 0, 0)
 
 ```
 
-#### `Quaternion`
+#### [`Quaternion`](http://docs.unity3d.com/ScriptReference/Quaternion.html)
 
 É uma estrutura bastante compelxa internamente, que serve apra representar rotações sem que ocorra o problema chamado de [trava gimbal](http://en.wikipedia.org/wiki/Gimbal_lock), em que um eixo "gruda" em outro e informação é perdida. Para definir rotações, dizemos quantos graus em cada eixo (x, y e z) formam essa rotação. No código, isso é feito através da propriedade `eulerAngles` e da função de classe `Quaternion.Euler()`.
 
@@ -141,7 +141,7 @@ Color.clear; // transparente total (0, 0, 0, 0)
 Quaternion olharParaCima45Graus = Quaternion.Euler( -45f, 0f, 0f );
 ``` 
 
-#### `Mathf`
+#### [`Mathf`](http://docs.unity3d.com/ScriptReference/Mathf.html)
 
 Esta classe é uma certa exceção em relação às classes anteriores. Ela é completamente estática e sua principal funcionalidade é dar acesso a uma grande biblioteca de funções matemáticas bastante úteis. Aqui estão alguns exemplos.
 
@@ -155,7 +155,7 @@ Mathf.Round( 1.75f ); // 2, arredonda para inteiro mais próximo
 Mathf.Ceil( 1.75f ); // 2, arredonda para cima Mathf.Floor( 1.75f ); // 1, arredonda para baixo
 ``` 
 
-#### `GameObject`
+#### [`GameObject`](http://docs.unity3d.com/ScriptReference/GameObject.html)
 
 É a classe-base de todos os objetos em cenas da Unity. Tudo que você vê na tela é uma derivação desta classe. `GameObject` podem ter referências a vários **componentes**, incluindo todos descritos mais adiante. Abaixo estão alguns exemplos de variáveis e funções.
 
@@ -174,7 +174,7 @@ O método `GetComponent<>()` é muito importante. Através dele, podemos acessar
 
 ## Componentes
 
-Além dos tipos de dados vistos acima, é interessante já ter uma ideia de quais tipos de componentes podemos utilizar na Unity. Os componentes de um objeto podem ser visualizados no painel *Inspector* quando selecionamos esse objeto no painel *Hierarchy* ou na *Scene*. Esta é apenas uma primeira introdução e cada um destes componentes será explicado em mais detalhe adiante.
+Além dos tipos de dados vistos acima, é interessante já ter uma ideia de quais tipos de componentes podemos utilizar na Unity. Os componentes de um objeto podem ser visualizados no painel *Inspector* quando selecionamos esse objeto no painel *Hierarchy* ou na *Scene*. Esta é apenas uma primeira introdução e cada um destes componentes será explicado em mais detalhe adiante. Todo component é derivado de uma classe-pai [Component](http://docs.unity3d.com/ScriptReference/Component.html).
 
 ### Transform
 
@@ -202,4 +202,4 @@ Componente que regula a existência doo objeto dentro da simulação de física 
 
 ## Referências
 
-> Gibson, Jeremy (2014-07-04). Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#. Pearson Education. Kindle Edition. 
+> Gibson, Jeremy (2014-07-04). Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#. Pearson Education.
