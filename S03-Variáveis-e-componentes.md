@@ -139,6 +139,11 @@ Color.clear; // transparente total (0, 0, 0, 0)
 ```c#
 // exemplo de definição de rotação
 Quaternion olharParaCima45Graus = Quaternion.Euler( -45f, 0f, 0f );
+
+// a propriedade rotation do transform é um Quaternion
+// aqui, ela recebe um novo Quaternion com uma rotacao
+// entre a atual e a identidade (neutra)
+transform.rotation = Quaternion.RotateTowards (transform.rotation, Quaternion.identity, 10f);
 ``` 
 
 #### [`Mathf`](http://docs.unity3d.com/ScriptReference/Mathf.html)
