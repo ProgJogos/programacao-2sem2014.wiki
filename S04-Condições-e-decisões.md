@@ -1,4 +1,4 @@
-Nesta semana, vamos trabalhar o que são [**condições**](#condicoes) e [**estruturas de decisão**](#estruturas-de-decisao) em programação. Vamos estudar operadores lógicos e comparações, assim como ver algumas aplicações dessas estruturas em jogos.
+Nesta semana, vamos trabalhar o que são [**condições**](#condições) e [**estruturas de decisão**](#estruturas-de-decisão) em programação. Vamos estudar operadores lógicos e comparações, assim como ver algumas aplicações dessas estruturas em jogos.
 
 ## Condições
 
