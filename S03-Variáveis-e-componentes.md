@@ -207,4 +207,4 @@ Componente que regula a existência doo objeto dentro da simulação de física 
 
 ## Referências
 
-> Gibson, Jeremy (2014-07-04). Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#. Pearson Education.
+> Gibson, Jeremy. **Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#**. Pearson Education. Capítulo 19.
