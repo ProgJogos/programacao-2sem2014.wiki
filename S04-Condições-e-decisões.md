@@ -10,17 +10,53 @@ Para facilitar nosso trabalho ao elaborar condições e as relações entre elas
 
 ### Operações lógicas
 
+Assim como podemos usar operadopres aritméticos para alterar e manipular valores numéricos, temos alguns operadores lógicos para combinar e processar valores lógicos.
+
 #### Operador NÃO (`!`)
+
+O operador **não** (`!`) inverte o valor de uma expressão ou variável lógica. É útil para condições como "enquanto a condição X não for verdadeira".
+
+```c#
+print (!true); // false
+
+bool gameOver = false;
+print (!gameOver); // true
+```
 
 #### Operador E (`&&`)
 
+O operador **e** (`&&`) combina duas variáveis ou expressões lógicas de forma que ambas devem ser verdadeiras para que o valor combinado seja também verdadeiro.
+
+```c#
+bool dia = true;
+bool nublado = false;
+
+print (dia && nublado); // false
+nublado = true;
+print (dia && nublado); // true
+```
+
 #### Operador OU (`||`)
 
-### Comparações
+O operador **ou** (`||`) combina duas expressões ou variáveis lógicas de forma que a combinação só é falsa se ambas as partes forem falsas. Tdoas as outras possibilidades são verdadeiras.
+
+```c#
+bool ganheiLoteria = true;
+bool fuiViajar = false;
+
+print (ganheiLoteria || fuiViajar); // true
+ganheiLoteria = false;
+print (ganheiLoteria || fuiViajar); // false
+
+```
+
+### Comparações e relações
+
+Para descrever e testar o estado de um programa, fazemos uso tanto de variáveis e expressões lógicas como as vistas acima, como de comparações e relações entre valores. Com os operadores abaixo, podemos tornar as diferentes relações enter números e valores gerais em condições lógicas verdadeiras ou falsas (booleanas).
 
 #### Igualdade (`==`) e desigualdade (`!=`)
 
-A comparação por igualdade (`==`) retorna `true` se os dois lados do operador tiverem o memso valor (em *tipos de valor*) ou se tiverem o mesmo endereço em memória (em *tipos de referência*). Retorna `false` caso contrário. O inverso vale para o operador de desigualdade (`!=`).
+A comparação por igualdade (`==`) retorna `true` se os dois lados do operador tiverem o mesmo valor (em *tipos de valor*) ou se tiverem o mesmo endereço em memória (em *tipos de referência*). Retorna `false` caso contrário. O inverso vale para o operador de desigualdade (`!=`).
 
 ```c#
 // igualdade
@@ -43,11 +79,23 @@ print (vidas != sentidos); // true
 
 #### Relacionais (`>, <, >=, <=`)
 
+Os operadores de **maior** `>`, **menor** `<`, **maior-igual** `>=` e **menor-igual** `<=` permitem a criação de condições relacionais variadas entre valores numéricos.
+
+```c#
+int hora = 8;
+print (hora >= 6); // true
+print (hora < 6); // false
+```
+
 ## Estruturas de decisão
 
 Estruturas de decisão usam condições para alternar o fluxo de operações dependendo de uma determinada situação. Na hora de traduzir esse tipo de estrutura para código, podemos utilizar algumas formas, detalhadas a seguir.
 
-#### "Se" (`if`)
+#### Se (`if`)
+
+O **if** é usado quando apenas o lado verdadeiro de uma condição tem operações específicas.
+
+![Fluxograma SE](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo_SE.svg)
 
 ```c#
 bool dia = true;
@@ -63,7 +111,11 @@ if (horas >= 12) {
 }
 ```
 
-#### "Se - senão" (`if - else`)
+#### Se - senão (`if - else`)
+
+O **if - else** nos permite definir operações específicas tanto para condições verdadeiras quanto para sua negação.
+
+![Fluxograma Se - senão](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo_SE-SENAO.svg)
 
 ```c#
 bool dia = true;
@@ -85,7 +137,11 @@ else {
 }
 ```
 
-#### "Se - senão se - senão" (`if - else if - else`)
+#### Se - senão se - senão (`if - else if - else`)
+
+O **if - else if - else** é útil quando temos operações específicas no caso de uma condição verdadeira e sua negação tem como primeira operação uma nova condição.
+
+![Fluxograma Se - senão se  - senão](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo_SE-SENAOSE-SENAO.svg)
 
 ```c#
 int horas = 13;
@@ -104,7 +160,7 @@ else {
 }
 ```
 
-#### "Escolha - caso" (`switch - case`)
+#### Escolha - caso (`switch - case`)
 
 A estrutura de *escolha - caso* é semelhante à estrutura anterior (*se - senão se - senão*), mas apresenta uma série de facilidades para determinadas situações, quando:
 
@@ -112,7 +168,9 @@ A estrutura de *escolha - caso* é semelhante à estrutura anterior (*se - senã
 2. A comparação é de *igualdade*;
 3. Serão realizadas *múltiplas comparações*;
 
-Ela permite definir lógicas para valores não previstos inicialmente (`default`) e facilita a leitura de escolhas entre múltiplas opções.
+Ela permite definir lógicas para valores não previstos inicialmente (`default`) e facilita a leitura de escolhas entre múltiplas opções. Exemplos: inputs, múltipla escolhas, casos com valores pré-definidos e específicos.
+
+![Fluxograma Escolha](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo_ESCOLHA.svg)
 
 ```c#
 int voto; // o numero selecionado
