@@ -3,13 +3,13 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[S04 Condições e decisões]]
+#### [[A04 Condições e decisões]]
 
 #### Aulas passadas
 
-+ [[S03 Variáveis e componentes]]
-+ [[S02 Introdução a Unity]]
-+ [[S01 Algoritmos e fluxogramas]]
++ [[A03 Variáveis e componentes]]
++ [[A02 Introdução a Unity]]
++ [[A01 Algoritmos e fluxogramas]]
 + [[Introdução ao curso]]
 
 ---
