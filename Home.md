@@ -3,14 +3,20 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A04 Condições e decisões]]
+#### [[A05 Repetições e laços]]
 
 #### Aulas passadas
 
++ [[A04 Condições e decisões]]
 + [[A03 Variáveis e componentes]]
 + [[A02 Introdução a Unity]]
 + [[A01 Algoritmos e fluxogramas]]
 + [[Introdução ao curso]]
+
+---
+### NACs
+
+#### 19/10 - [[NAC 1 Variáveis condições e decisões]]
 
 ---
 ### Praticidades
