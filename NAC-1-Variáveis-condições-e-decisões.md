@@ -1,5 +1,3 @@
-# NAC 1 - Variáveis, condições e decisões
-
 Os exercícios abaixo devem ser feitos em C#, de forma que sejam executados com sucesso dentro do editor da Unity. Os scripts criados devem estar anexados à *MainCamera* de sua respectiva cena, com um script por cena. 
 
 A entrega da resolução dos exercícios é **obrigatória** e vale pontos para a parte de avaliação continuada da disciplina. Esta atividade é **individual**.
