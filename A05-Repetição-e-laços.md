@@ -2,7 +2,7 @@ Nesta aula, vamos estudar **estruturas de repetição**, também chamadas de la�
 
 ## O poder da repetição
 
-Como computadores são tremendamente rápidos, não cansam de realizar operações parecidas e têm boa memória, o uso de repetições fica bastante mais fácil. Repetições estão presentes em aplicações de todos tipos, desde o tratamneto de milhões de dados quanto ao cálculos repetitivos como fatoriais ou o [método de MonteCarlo](http://pt.wikipedia.org/wiki/M%C3%A9todo_de_Monte_Carlo).
+Como computadores são tremendamente rápidos, não cansam de realizar operações parecidas e têm boa memória, o uso de repetições fica bastante mais fácil. Repetições estão presentes em aplicações de todos tipos, desde o tratamneto de milhões de dados quanto ao cálculos repetitivos como fatoriais ou o [método de Monte Carlo](http://pt.wikipedia.org/wiki/M%C3%A9todo_de_Monte_Carlo).
 
 Na linguagem C# trabalhamos com 4 tipos básicos de repetições, descritos em mais detalhes abaixo.
 
