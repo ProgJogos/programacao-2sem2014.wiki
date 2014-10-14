@@ -5,7 +5,7 @@ A entrega da resolução dos exercícios é **obrigatória** e vale pontos para 
 #### Instruções de entrega
 
 1. Preparar **um arquivo .zip contendo um projeto da Unity com uma cena para cada exercício**. As cenas devem ser nomeadas: *Cena_Ex1*, *Cena_Ex2* e assim sucessivamente. 
-2. Nomear o arquivo da seguinte maneira: **NOME DO ALUNO_TURMA_NAC1.zip**. Ex. *Enric Llagostera_2C_NAC1.zip*
+2. Nomear o arquivo da seguinte maneira: **NOME_TURMA_NAC1.zip**. Ex. *Enric Llagostera_2C_NAC1.zip*
 3. Enviar o arquivo como anexo para o email [profenric.llagostera@fiap.com.br](mailto:profenric.llagostera@fiap.com.br);
 
 #### Prazo para entrega
