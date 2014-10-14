@@ -3,7 +3,7 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A05 Repetições e laços]]
+#### [[A05 Repetição e laços]]
 
 #### Aulas passadas
 
