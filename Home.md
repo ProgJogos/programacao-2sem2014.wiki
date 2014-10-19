@@ -3,13 +3,7 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-<<<<<<< HEAD
 #### [[A06 Listas e arrays]]
-=======
-#### [[A05 Repetição e laços]]
->>>>>>> origin/master
-
-#### Aulas passadas
 
 + [[A05 Repetições e laços]]
 + [[A04 Condições e decisões]]
