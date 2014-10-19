@@ -1,4 +1,4 @@
-Nesta aula, vamos trabalhar com dois tipos básicos de coleções de dados: [listas](#listas) e [arrays](#arrays) (ou vetores, em português).
+Nesta aula, vamos trabalhar com dois tipos básicos de coleções de dados: [listas](#listas-list) e [arrays](#arrays-vetores) (ou vetores, em português).
 
 ## Coleções
 

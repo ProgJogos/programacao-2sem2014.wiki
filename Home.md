@@ -5,7 +5,7 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 
 #### [[A06 Listas e arrays]]
 
-+ [[A05 Repetições e laços]]
++ [[A05 Repetição e laços]]
 + [[A04 Condições e decisões]]
 + [[A03 Variáveis e componentes]]
 + [[A02 Introdução a Unity]]
