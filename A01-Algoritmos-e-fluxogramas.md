@@ -1,4 +1,4 @@
-2Nesta semana vamos discutir o que são videogames e computadores, seu [funcionamento](#como-funciona-um-computador), o que são [programas de computador](#o-que-%C3%A9-um-programa-de-computador), [algoritmos](#algoritmos) e [fluxogramas](#fluxogramas) e como podemos [usá-los para pensar sobre e fazer videogames](#e-os-videogames).
+Nesta semana vamos discutir o que são videogames e computadores, seu [funcionamento](#como-funciona-um-computador), o que são [programas de computador](#o-que-%C3%A9-um-programa-de-computador), [algoritmos](#algoritmos) e [fluxogramas](#fluxogramas) e como podemos [usá-los para pensar sobre e fazer videogames](#e-os-videogames).
 
 ---
 ### O que é um videogame?

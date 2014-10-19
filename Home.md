@@ -3,10 +3,11 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A05 Repetições e laços]]
+#### [[A06 Listas e arrays]]
 
 #### Aulas passadas
 
++ [[A05 Repetições e laços]]
 + [[A04 Condições e decisões]]
 + [[A03 Variáveis e componentes]]
 + [[A02 Introdução a Unity]]
