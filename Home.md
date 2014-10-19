@@ -1,6 +1,6 @@
 Este repositório é um conjunto de textos e links sobre a programação e desenvolvimento de jogos usando a ferramenta Unity e C#. O material aqui reunido está em constante manutenção e expansão.
 
-##### Dicas: [[erros]]
+##### Dicas: [[Corrigindo erros]]
 
 ---
 ### Aulas
