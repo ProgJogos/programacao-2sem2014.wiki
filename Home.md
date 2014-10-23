@@ -1,6 +1,6 @@
 Este repositório é um conjunto de textos e links sobre a programação e desenvolvimento de jogos usando a ferramenta Unity e C#. O material aqui reunido está em constante manutenção e expansão.
 
-##### Dicas: [Como codificar um fluxograma](https://docs.google.com/document/d/1mnhVL5siBNPBC-cVsGa7yJl67GqPinuo6w9jWEaJyzk/pub)
+##### Dicas: [Como codificar um fluxograma](https://docs.google.com/document/d/1mnhVL5siBNPBC-cVsGa7yJl67GqPinuo6w9jWEaJyzk/edit?usp=sharing)
 ##### Dicas: [[Corrigindo erros]]
 
 ---
