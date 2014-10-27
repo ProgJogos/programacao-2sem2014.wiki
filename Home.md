@@ -6,8 +6,9 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A06 Listas e arrays]]
+#### [[A07 Funções]]
 
++ [[A06 Listas e arrays]]
 + [[A05 Repetição e laços]]
 + [[A04 Condições e decisões]]
 + [[A03 Variáveis e componentes]]

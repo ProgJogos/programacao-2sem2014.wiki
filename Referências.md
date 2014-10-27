@@ -1,11 +1,10 @@
 Conjunto variado de materiais com mais informações sobre os assuntos do curso.
 
-O livero que eestou utilizando como maior referência é o seguinte:
+O livro que estou utilizando como maior referência é o seguinte:
 
 > GIBSON, Jeremy. **Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C#**. Pearson Education, 2014.
 
 Ainda não está disponível na biblioteca e nem em português, mas realizei várias adaptações de trechos na wiki.
-
 
 ### Livros
 
