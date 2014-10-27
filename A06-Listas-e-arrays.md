@@ -84,6 +84,15 @@ foreach (float preco in precos)
 // preço é: 0
 ```
 
+Uma outra forma de percorrer um array envolve usar um `for` para criar índices sucessivos, como no exemplo abaixo. Esta maneira é bastante útil para quando precisamos tanto de índices quanto de valores do array.
+
+```c#
+for (int i = 0; i < precos.Length; i++)
+{
+    print(precos[i]);
+}
+```
+
 ## Saiba mais
 
 + Docs: [List<T>](http://msdn.microsoft.com/pt-br/library/6sh2ey19(v=vs.110).aspx)
