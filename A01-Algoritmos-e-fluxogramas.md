@@ -67,7 +67,7 @@ inicio
 fim.
 ```
 
-![Fluxograma : SomarDoisValores](https://dl.dropboxusercontent.com/u/18325132/IMGS/Exemplo%20de%20fluxograma.svg)
+![Fluxograma : SomarDoisValores](https://dl.dropboxusercontent.com/u/18325132/IMGS/Fluxo1.png)
 
 Quando criamos algoritmos (ou programamos computadores), estamos descrevendo a resolução de um problema ou a execução de um processo. É importante sempre pensar em *como representar problemas grandes em partes menores*, as quais podemos resolver com instruções simples e não-ambíguas. Os conceitos mais importantes para alcançar esse objetivo são as noções de **sequência**, **decisão** e **repetição**. Cada uma delas está explicada em mais detalhes abaixo.
  
