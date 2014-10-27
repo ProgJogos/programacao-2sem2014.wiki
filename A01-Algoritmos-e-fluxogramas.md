@@ -112,7 +112,7 @@ Uma tarefa importante desse processo é transformar instruções complexas (e de
 
 ### Exemplo: Breakout
 
-![Screenshot de Brakout](http://www.inkwallpaper.com/wp-content/uploads/2014/07/atari_breakout_background_photo.jpg)
+![Screenshot de Brakout](https://dl.dropboxusercontent.com/u/18325132/IMGS/breakout.jpg)
 
 O jogador controla uma raquete retangular que rebate uma bola em direção a um conjunto de blocos. Quando a bola bate em um bloco, ela o destrói. O objetivo do jogo é destruir todos os blocos sem deixar a bola cair abaixo da raquete do jogador.
 
