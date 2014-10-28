@@ -41,9 +41,12 @@ void Descrever ()
 {
   if(temperatura > 20)
   {
-    print("o dai estava quente");
+    print("o dia estava quente");
   }
-  print("o dia estava frio");
+  else
+  {
+    print("o dia estava frio");
+  }
 }
 
 // é obrigatório retornar um Vector3
