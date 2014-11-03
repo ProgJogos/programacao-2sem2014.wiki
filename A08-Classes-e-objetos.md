@@ -113,7 +113,7 @@ Para definir encapsulamento de cada membro da classe, usamos os modificadores de
 
 ### Polimorfismo
 
-**Polimorfismo** significa que você pode ter múltiplas classes que podem ser usadas intercambiavelmente, mesmo que cada classe implemente as mesmas propriedades e métodos de modos diferentes.
+**Polimorfismo** significa que você pode ter múltiplas classes que podem ser usadas intercambiavelmente, mesmo que cada classe implemente as mesmas propriedades e métodos de modos diferentes. Exemplos em breve.
 
 ### Componentes e `MonoBehaviour`
 
