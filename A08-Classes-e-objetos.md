@@ -121,5 +121,4 @@ Cada script e componente na Unity deriva de uma superclasse chamada [`MonoBehavi
 + Artigo: [Usando construtores em heranças (EN)](http://www.dotnetperls.com/base)
 + Docs: [GameObject (EN)](http://docs.unity3d.com/ScriptReference/GameObject.html)
 + Docs: [MonoBehaviour (EN)](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
-+ Vídeo: [C# vs JS na Unity (EN)](http://unity3d.com/learn/tutorials/modules/beginner/scripting/c-sharp-vs-javascript-syntax)
 + Gibson, Jeremy. Introduction to Game Design, Prototyping, and Development: From Concept to Playable Game with Unity and C# (p. 379). Pearson Education. Capítulo 25.
