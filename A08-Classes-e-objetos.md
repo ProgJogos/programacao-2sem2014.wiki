@@ -10,15 +10,14 @@ Para definir esses objetos, utilizamos uma estrutura chamada [classe](#classes).
 
 > Uma classe é uma construção que permite que você crie seus próprios tipos personalizados, agrupando variáveis de outros tipos, métodos e eventos. Uma classe é como um modelo. Define os dados e comportamento de um tipo. Se a classe não é declarada como estática (STATIC), o código do cliente pode ser usado por meio da criação de objetos de ou de instâncias de que são atribuídas a uma variável. [MSDN](http://msdn.microsoft.com/pt-br/library/x9afc042.aspx)
 
-Classes podem também ser [estáticas](http://msdn.microsoft.com/pt-br/library/79b3xss3.aspx), ou seja, classes que não podem ser instanciadas. Você acessa os membros (atributos e métodos) através da própria classe. É bastante comum para a criação de classes de utilidades (*ex. Input, Mathf, Application*) e para criar algum estado global acesível em todo o programa.
+Classes podem também ser [estáticas](http://msdn.microsoft.com/pt-br/library/79b3xss3.aspx), ou seja, classes que não podem ser instanciadas. Você acessa os membros (atributos e métodos) através da própria classe. É bastante comum para a criação de classes de utilidades (*ex. Input, Mathf, Application*) e para criar algum estado global acessível em todo o programa. 
 
-#### Construtores
-
-> Construtores são os métodos da classe que são executados automaticamente quando um objeto de um determinado tipo é criado. Os construtores geralmente inicializam os membros de dados do novo objeto. Um construtor pode executar apenas uma vez quando uma classe é criada. Além disso, o código no construtor é sempre executado antes de qualquer outro código em uma classe.
+Veja o exemplo de classe abaixo.
 
 ```c#
 public class Item
 {
+    // atributos / variaveis
     public float peso;
     public int preco;
     
@@ -28,8 +27,18 @@ public class Item
         this.peso = peso;
         this.preco = preco;
     }
+
+    // método / função
+    public void Descrever ()
+    {
+        Debug.Log ("Item pesa " + peso + " e custa " + preco);
+    }
 }
 ```
+
+#### Construtores
+
+> Construtores são os métodos da classe que são executados automaticamente quando um objeto de um determinado tipo é criado. Os construtores geralmente inicializam os membros de dados do novo objeto. Um construtor pode executar apenas uma vez quando uma classe é criada. Além disso, o código no construtor é sempre executado antes de qualquer outro código em uma classe.
 
 ### Objetos
 
