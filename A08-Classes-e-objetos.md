@@ -1,4 +1,4 @@
-Nesta aula vamos trabalhar os fundamentos da chamada **programação orientada a objetos**. Vamos conhecer e criar [classes](#classes) e aprender a utilizar [objetos](#objetos). Também serão discutidos os conceitos de [herança](#herança), [agregação](#agregação) e [polimorfismo](#polimorfismo).
+Nesta aula vamos trabalhar os fundamentos da chamada **programação orientada a objetos**. Vamos conhecer e criar [classes](#classes) e aprender a utilizar [objetos](#objetos). Também serão discutidos os conceitos de [herança](#herança), [encapsulamento](#encapsulamento) e [polimorfismo](#polimorfismo). Também vamos falar um poucod e [componentes da Unity](#componentes-e-monobehaviour).
 
 ## [Programação orientada a objetos](http://pt.wikipedia.org/wiki/Orienta%C3%A7%C3%A3o_a_objetos)
 
@@ -34,6 +34,21 @@ public class Item
 ### Objetos
 
 > Uma definição de classe ou de estrutura é como um modelo que especifica o que o tipo pode fazer. Um objeto é basicamente um bloco de memória que foi atribuído e configurado de acordo com o modelo. Um programa pode criar vários objetos da mesma classe. Os objetos são chamados também instâncias, e podem ser armazenados em uma variável chamada ou matriz ou na coleção. O código do cliente é o código que usa essas variáveis para chamar os métodos e para acessar as propriedades públicas do objeto. Em uma linguagem orientada a objeto como C#, um programa típico consiste em vários objetos que interagem dinamicamente. [MSDN](http://msdn.microsoft.com/pt-br/library/ms173110.aspx)
+
+Novas instâncias de uma classe são criadas através dos [construtores](#contrutores) já mencionados. Se tentarmos acessar uma variável ou método de uma classe antes de usarmos o construtor, teremos um erro de acesso a nulo (`NullReferenceException`). Veja o exemplo abaixo.
+
+```c#
+// variavel que guarda uma instancia de Item
+public Item pocao;
+
+print ( pocao.peso ); // Erro, pocao é nula
+
+// criamos uma nova instancia 
+// e guardamos na variavel pocao
+pocao = new Item (2f, 200);
+
+print ( pocao.peso ); // 2
+```
 
 ---
 
@@ -97,6 +112,7 @@ Cada script e componente na Unity deriva de uma superclasse chamada [`MonoBehavi
 
 ## Saiba mais
 
++ Artigo: [Orientação a objetos (Wikipedia)](http://pt.wikipedia.org/wiki/Orienta%C3%A7%C3%A3o_a_objetos)
 + Artigo: [Guia de programação orientada a objetos da MSDN](http://msdn.microsoft.com/pt-br/library/dd460654.aspx)
 + Artigo: [MSDN - Classes](http://msdn.microsoft.com/pt-br/library/x9afc042.aspx)
 + Artigo: [MSDN - Classes estáticas](http://msdn.microsoft.com/pt-br/library/79b3xss3.aspx)
