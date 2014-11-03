@@ -54,7 +54,7 @@ print ( pocao.peso ); // 2
 
 ### Herança
 
-De forma simplificada, o ceonceito de **herança** descreve a habilidade de se criarem novas classes baseadas em uma classe existente. A *subclasse* criada assim conhece todos os membros da **superclasse** de que herda e pode criar novas funcionalidades e estados.
+De forma simplificada, o conceito de **herança** descreve a habilidade de se criarem novas classes baseadas em uma classe existente. A *subclasse* criada assim conhece todos os membros da *superclasse* de que herda e pode criar novas funcionalidades e estados.
 
 > A herança permite a você criar novas classes que reutilizam, estendem e modificam o comportamento que está definido em outras classes. As classe cujos membros são herdados é chamada de classe base, e a classe que herda a esses membros é chamado de classe a derivada. Uma classe derivada pode ter somente uma classe base direta. [MSDN](http://msdn.microsoft.com/pt-br/library/ms173149.aspx)
 
