@@ -1,4 +1,4 @@
-Nesta aula vamos trabalhar os fundamentos da chamada **programação orientada a objetos**. Vamos conhecer e criar [classes](#classes) e aprender a utilizar [objetos](#objetos). Também serão discutidos os conceitos de [herança](#herança), [encapsulamento](#encapsulamento) e [polimorfismo](#polimorfismo). Também vamos falar um poucod e [componentes da Unity](#componentes-e-monobehaviour).
+Nesta aula vamos trabalhar os fundamentos da chamada **programação orientada a objetos**. Vamos conhecer e criar [classes](#classes) e aprender a utilizar [objetos](#objetos). Também serão discutidos os conceitos de [herança](#herança), [encapsulamento](#encapsulamento) e [polimorfismo](#polimorfismo). Também vamos falar um pouco de [componentes da Unity](#componentes-e-monobehaviour).
 
 ## [Programação orientada a objetos](http://pt.wikipedia.org/wiki/Orienta%C3%A7%C3%A3o_a_objetos)
 
