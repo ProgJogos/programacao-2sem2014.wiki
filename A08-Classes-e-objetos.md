@@ -40,6 +40,14 @@ public class Item
 
 > Construtores são os métodos da classe que são executados automaticamente quando um objeto de um determinado tipo é criado. Os construtores geralmente inicializam os membros de dados do novo objeto. Um construtor pode executar apenas uma vez quando uma classe é criada. Além disso, o código no construtor é sempre executado antes de qualquer outro código em uma classe.
 
+#### Propriedades
+
+É uma forma de definir como um atributo será alterado. É um tipo de proteção em torno de um atributo, utilizando duas funções especiais `get` e `set`. Ao utilizar propriedades, você dá acesso a uma variável, mas define o que acontece cada vez que ela é alterada (`set`) ou consultada (`get`). Também é possível criar propriedades que permitem apenas a leitura, ao se omitir o seu `set`. Propriedades são bastante práticas para quando mudar o valor de uma variável / atributo tem implicações em outras partes da classe.
+
+```csharp
+
+```
+
 ### Objetos
 
 > Uma definição de classe ou de estrutura é como um modelo que especifica o que o tipo pode fazer. Um objeto é basicamente um bloco de memória que foi atribuído e configurado de acordo com o modelo. Um programa pode criar vários objetos da mesma classe. Os objetos são chamados também instâncias, e podem ser armazenados em uma variável chamada ou matriz ou na coleção. O código do cliente é o código que usa essas variáveis para chamar os métodos e para acessar as propriedades públicas do objeto. Em uma linguagem orientada a objeto como C#, um programa típico consiste em vários objetos que interagem dinamicamente. [MSDN](http://msdn.microsoft.com/pt-br/library/ms173110.aspx)
