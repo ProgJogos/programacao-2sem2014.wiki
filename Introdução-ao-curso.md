@@ -27,7 +27,7 @@ A avaliação acontece em 3 partes:
 
 + **NACs** : São atividades de avaliação continuada. No nosso caso, são listas de exerícios, apresentações e outras atividades obrigatórias. Totalizam *2 pontos* da nota final.
 
-+ **Projeto integrador (PI)** : É um projeto que envovle todas as disciplinas do curso. É realizado em equipes e tem como objetivo relacionar e desenvolver conhecimetnos conjuntos entre as diversas áreas, além de fornecer a experiência de desenvolver um projeto. Totaliza *3 pontos* da nota final.
++ **Projeto integrador (PI)** : É um projeto que envolve todas as disciplinas do curso. É realizado em equipes e tem como objetivo relacionar e desenvolver conhecimetnos conjuntos entre as diversas áreas, além de fornecer a experiência de desenvolver um projeto. Totaliza *3 pontos* da nota final.
 
 + **Prova semestral** : É uma prova realziada no final do semestre, com o objetivo de avaliar seu aprendizado ao longo da disciplina como um todo. Totaliza *5 pontos* da nota final.
 
