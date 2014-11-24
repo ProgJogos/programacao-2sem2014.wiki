@@ -16,7 +16,7 @@ Aqui está uma pequena lista de jogos clássicos desse tipo de plataforma, a mai
 + [Defender](http://en.wikipedia.org/wiki/Defender_(video_game))
 + [Gravitar](http://en.wikipedia.org/wiki/Gravitar)
 
-É possível encontrar ROMs para emular e jogar esses jopos no site [AtariAge](http://atariage.com/). Um bom emulador gratuito de Atari 2600 é o [Stella](http://stella.sourceforge.net/). Uma coletânea de ROMs, para fins de estudo, pode ser [baixada aqui](https://dl.dropboxusercontent.com/u/18325132/AtariROMs.zip).
+É possível encontrar ROMs para emular e jogar esses jogos no site [AtariAge](http://atariage.com/). Um bom emulador gratuito de Atari 2600 é o [Stella](http://stella.sourceforge.net/). Uma coletânea de ROMs, para fins de estudo, pode ser [baixada aqui](https://dl.dropboxusercontent.com/u/18325132/AtariROMs.zip).
 
 ## Análise de jogos
 
