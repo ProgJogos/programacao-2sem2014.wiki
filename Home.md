@@ -21,7 +21,8 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### NACs
 
-#### 19/10 - [[NAC 1 Variáveis condições e decisões]]
+#### [[NAC 03 Análise de jogos de referência]]
+##### [[NAC 1 Variáveis condições e decisões]]
 
 ---
 ### Praticidades
