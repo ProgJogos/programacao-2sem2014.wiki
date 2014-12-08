@@ -37,10 +37,10 @@ Se a aplicação de forças ocorrer durante vários frames (ex. enquanto um joga
 
 Utilizando as funções-evento dos colisores pode-se detectar quando uma colisão começa (`OnCollisionEnter`), se mantém (`OnCollisionStay`) ou termina (`OnCollisionExit`). Além de detecção e tratamentod e colisões, pode-se trabalhar usando volumes como sensores, o que tira a solidez de um volume e permite seu acesso através de funções evento como `OnTriggerEnter`, `OnTriggerStay` e `OnTriggerExit`. Essas funções podem receber como parâmetros informações sobre o objeto que colidiu com o objeto atual ou sobre a própria colisão, permitindo controles como checar o nome de um objeto ou a força e posição de uma colisão. 
 
-Exemplo: destruir um objeto quando colidir com o objeto atual.
+Exemplo: destruir um objeto que colidir com o objeto atual.
 
 ```
-function OnCollisionEnter (Collision colisao) {
+void OnCollisionEnter (Collision colisao) {
     Destroy(colisao.gameObject);
 }
 ```
