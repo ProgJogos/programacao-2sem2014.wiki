@@ -6,8 +6,10 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A09 Criando um jogo arcade]]
+#### [[A11 Input]]
 
++ [[A10 Física]]
++ [[A09 Criando um jogo arcade]]
 + [[A08 Classes e objetos]]
 + [[A07 Funções]]
 + [[A06 Listas e arrays]]
@@ -21,7 +23,8 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### NACs
 
-#### 19/10 - [[NAC 1 Variáveis condições e decisões]]
+#### [[NAC 03 - Análise de jogos de referência]]
+##### [[NAC 1 Variáveis condições e decisões]]
 
 ---
 ### Praticidades

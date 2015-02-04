@@ -2,7 +2,7 @@ Nesta aula, vamos trabalhar a criação de um jogo-exemplo na Unity, nos baseand
 
 ## Jogos arcade
 
-Para esta atividade de criação de jogo-exemplo, vamos escolher um jogo arcade antigo para analisar e criar uma cópia. Aqui está uma pequena lista de jogos clássicos desse tipo de plataforma, a maioria ainda da época do [Atari 2600](http://pt.wikipedia.org/wiki/Atari_2600). Para uma lista mais completa, [clique aqui](http://pt.wikipedia.org/wiki/Lista_de_jogos_do_Atari_2600). Mais informações sobre o período histórico em que arcades eram a principal forma dos jogos digitais podem ser [encontradas aqui](http://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games).
+Aqui está uma pequena lista de jogos clássicos desse tipo de plataforma, a maioria ainda da época do [Atari 2600](http://pt.wikipedia.org/wiki/Atari_2600). Para uma lista mais completa, [clique aqui](http://pt.wikipedia.org/wiki/Lista_de_jogos_do_Atari_2600). Mais informações sobre o período histórico em que arcades eram a principal forma dos jogos digitais podem ser [encontradas aqui](http://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games).
 
 + [Breakout](http://pt.wikipedia.org/wiki/Breakout_(jogo_eletr%C3%B4nico))
 + [Pac-man](http://pt.wikipedia.org/wiki/Pac_man)
@@ -16,7 +16,7 @@ Para esta atividade de criação de jogo-exemplo, vamos escolher um jogo arcade 
 + [Defender](http://en.wikipedia.org/wiki/Defender_(video_game))
 + [Gravitar](http://en.wikipedia.org/wiki/Gravitar)
 
-É possível encontrar ROMs para emular e jogar esses jopos no site [AtariAge](http://atariage.com/). Um bom emulador gratuito de Atari 2600 é o [Stella](http://stella.sourceforge.net/). Uma coletânea de ROMs, para fins de estudo, pode ser [baixada aqui](https://dl.dropboxusercontent.com/u/18325132/AtariROMs.zip).
+É possível encontrar ROMs para emular e jogar esses jogos no site [AtariAge](http://atariage.com/). Um bom emulador gratuito de Atari 2600 é o [Stella](http://stella.sourceforge.net/). Uma coletânea de ROMs, para fins de estudo, pode ser [baixada aqui](https://dl.dropboxusercontent.com/u/18325132/AtariROMs.zip).
 
 ## Análise de jogos
 
