@@ -4,6 +4,10 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ##### Dicas: [[Corrigindo erros]]
 
 ---
+### Projeto Integrador
+
+#### [Exemplo de SCRUM](https://docs.google.com/spreadsheets/d/1ImXEW40JC0LGE5-RYNj-w_QRgGU5RIoUWqkTUS8pFDg/edit?usp=sharing)
+---
 ### Aulas
 
 #### [[A11 Input]]
