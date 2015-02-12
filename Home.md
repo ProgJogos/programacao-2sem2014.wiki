@@ -6,6 +6,8 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Projeto Integrador
 
+#### [[NAC 04]] - Planejamento de SCRUM
+
 #### [Exemplo de SCRUM](https://docs.google.com/spreadsheets/d/1ImXEW40JC0LGE5-RYNj-w_QRgGU5RIoUWqkTUS8pFDg/edit?usp=sharing)
 ---
 ### Aulas
