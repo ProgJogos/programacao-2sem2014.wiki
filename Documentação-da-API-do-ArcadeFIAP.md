@@ -1,17 +1,14 @@
-Aqui está a documentação da API do Arcade, ou seja, as funções que devem ser usadas para acessar funcionalidades específicas da máquina.
+Aqui está a documentação da API do Arcade, ou seja, as funções que devem ser usadas para acessar funcionalidades específicas da máquina. Essa API está incluída no pacote linkado abaixo. Para utilizá-la, o prefab `ArcadeFIAP` deve ser incluído na primeira cena do jogo.'
 
 ## Fluxo de jogo
+O fluxo do jogo é controlado pelo prefab `ArcadeFIAP`. para isso, alguns comandos do sistema de Input são reservados para o funcionamento do arcade e por isso essas combinações de comandos nao devem ser usadas para a lógica interna do seu jogo. Veja a lista abaixo:
 
-As funções abaixo são chamadas em momentos específicos do jogo.
-
-#### `void ComecarJogo()`
-
-
-
+- **HOME + START de qualquer jogador:** sai do jogo atual e vai para a tela de escolha de jogos.
+- **HOME do jogador 1 + HOME do jogador 2:** reinicia o jogo atual.
 
 ## Input
 
-Série de funções e valores para interagir com os controles do arcade. É obrigatório usar essas funções para o input dos jogos. Cada input tem uma alternativa no teclado, listadas abaixo.
+Série de funções e valores para interagir com os controles do arcade. É obrigatório usar essas funções para o input dos jogos. Cada input tem uma alternativa no teclado, listadas abaixo. Os estudantes não devem utilizar o `InputManager` de seus projetos, ele será alterado pelo pacote da API.
 
 ##### Jogador 1
 
