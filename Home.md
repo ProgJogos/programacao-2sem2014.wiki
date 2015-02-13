@@ -12,8 +12,10 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A11 Input]]
+#### [[A12 Animação e máquina de estados]]
+#### [[A12 Gráficos 2D]]
 
++ [[A11 Input]]
 + [[A10 Física]]
 + [[A09 Criando um jogo arcade]]
 + [[A08 Classes e objetos]]
