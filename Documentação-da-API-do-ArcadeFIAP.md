@@ -32,7 +32,7 @@ Série de funções e valores para interagir com os controles do arcade. É obri
 - START (I)
 - MENU (O)
 
-#### `enum EBotao`
+##### `enum EBotao`
 
 Esse enum é usado como parâmetro para receber informações sobre cada um dos botões do arcade.
 
@@ -41,25 +41,25 @@ Esse enum é usado como parâmetro para receber informações sobre cada um dos 
 - `START`
 - `MENU`
 
-#### `enum EEixo`
+##### `enum EEixo`
 
 Esse enum é usado para receber informações sobre o movimento direcional do jogador.
 
 - `VERTICAL`
 - `HORIZONTAL`
 
-#### `bool ApertouBotao (int jogador, EBotao botao)`
+##### `bool ApertouBotao (int jogador, EBotao botao)`
 
 Retorna `true` quando o botão foi pressionado **neste** frame. Parecido com `Input.GetButtonDown`.
 
-#### `bool SoltouBotao (int jogador, EBotao botao)`
+##### `bool SoltouBotao (int jogador, EBotao botao)`
 
 Retorna `true` quando o botão foi solto **neste** frame. Parecido com `Input.GetButtonUp`.
 
-#### `bool BotaoApertado (int jogador, EBotao botao)`
+##### `bool BotaoApertado (int jogador, EBotao botao)`
 
 Retorna `true` quando o botão está pressionado. Parecido com `Input.GetButton`.
 
-#### `float Eixo (int jogador, EEixo eixo)`
+##### `float Eixo (int jogador, EEixo eixo)`
 
-Devolve o valor -1 a 1 relativo ao eixo direcional do jogador desejado.
+Devolve o valor -1 a 1 relativo ao eixo direcional do jogador desejado. Parecido com o `Input.GetAxis`.
