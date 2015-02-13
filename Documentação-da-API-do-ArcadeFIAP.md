@@ -8,7 +8,7 @@ O fluxo do jogo é controlado pelo prefab `ArcadeFIAP`. para isso, alguns comand
 
 ## Input
 
-Série de funções e valores para interagir com os controles do arcade. É obrigatório usar essas funções para o input dos jogos. Cada input tem uma alternativa no teclado, listadas abaixo. Os estudantes não devem utilizar o `InputManager` de seus projetos, ele será alterado pelo pacote da API.
+Série de funções e valores para interagir com os controles do arcade. É obrigatório usar essas funções para o input dos jogos. Cada input tem uma alternativa no teclado, listadas abaixo. Os estudantes não devem utilizar o `InputManager` de seus projetos, ele será alterado pelo pacote da API. Se alguma função receber parâmetros inválidos (ex. jogador 3), erros vão aparecer no console.
 
 ##### Jogador 1
 
