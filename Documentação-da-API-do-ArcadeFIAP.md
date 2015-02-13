@@ -10,27 +10,16 @@ O fluxo do jogo é controlado pelo prefab `ArcadeFIAP`. para isso, alguns comand
 
 Série de funções e valores para interagir com os controles do arcade. É obrigatório usar essas funções para o input dos jogos. Cada input tem uma alternativa no teclado, listadas abaixo. Os estudantes não devem utilizar o `InputManager` de seus projetos, ele será alterado pelo pacote da API. Se alguma função receber parâmetros inválidos (ex. jogador 3), erros vão aparecer no console.
 
-##### Jogador 1
-
-- Direcional para cima (W)
-- Direcional para esquerda (A)
-- Direcional para baixo (S)
-- Direcional para direita (D)
-- Acao1 (Z)
-- Acao2 (X)
-- START (1)
-- MENU (2)
-
-##### Jogador 2
-
-- Direcional para cima (Cima)
-- Direcional para esquerda (Esquerda)
-- Direcional para baixo (Baixo)
-- Direcional para direita (Direita)
-- Acao1 (K)
-- Acao2 (L)
-- START (I)
-- MENU (O)
+Controle | Jogador 1 | Jogador 2
+---------|-----------|----------
+Direcional para cima | W | Cima
+Direcional para esquerda | A | Esquerda
+Direcional para baixo | S | Baixo
+Direcional para direita | D | Direita
+Acao1 | Z | K 
+Acao2 | X | L
+Start | 1 | I
+Menu | 2 | O
 
 ##### `enum EBotao`
 
