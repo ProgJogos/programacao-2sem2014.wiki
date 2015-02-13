@@ -1,4 +1,4 @@
-Aqui está a documentação da API do Arcade, ou seja, as funções que devem ser usadas para acessar funcionalidades específicas da máquina. Essa API está incluída no pacote linkado abaixo. Para utilizá-la, o prefab `ArcadeFIAP` deve ser incluído na primeira cena do jogo.'
+Aqui está a documentação da API do Arcade, ou seja, as funções que devem ser usadas para acessar funcionalidades específicas da máquina. Essa API está incluída no pacote linkado abaixo. Para utilizá-la, o prefab `ArcadeFIAP` deve ser incluído na primeira cena do jogo.
 
 ## Fluxo de jogo
 O fluxo do jogo é controlado pelo prefab `ArcadeFIAP`. para isso, alguns comandos do sistema de Input são reservados para o funcionamento do arcade e por isso essas combinações de comandos nao devem ser usadas para a lógica interna do seu jogo. Veja a lista abaixo:
