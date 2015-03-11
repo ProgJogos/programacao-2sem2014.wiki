@@ -26,11 +26,28 @@ void FixedUpdate() {
 
 **Contras:** Depende da hierarquia de cada objeto. Não é editável no `Inspector`. Acopla os dois componentes de forma bastante forte, o que torna o código mais interdependente e menos flexível.
 
-`void SendMessage("nomeFuncao")`
+#### Mensagens
 
-`void BroadCastMessage("nomeFuncao")`
+A Unity tem um sistema de mensagens que podem ser enviadas entre componentes e `GameObject`s. Cada mensagem é, na verdade, a chamada para uma função, que pode receber parâmetros opcionalmente. As principais funções relacionadas às mensagens são:
 
-`void SendMessageUpwards("nomeFuncao")`
+`void SendMessage("nomeFuncao")`. Envia uma mensagem para os componentes de um `GameObject`. Se algum deles tiver um componente com essa função, ela será executada.
+
+`void BroadcastMessage("nomeFuncao")`. Envia uma mensagem para todos os filhos de um `GameObject`. Se algum deles tiver um componente com essa função, ela será executada.
+
+`void SendMessageUpwards("nomeFuncao")`. Envia uma mensagem para os ancestrais (pai, avô, etc) de um `GameObject`. Se algum deles tiver um componente com essa função, ela será executada.
+
+```csharp
+
+// no componente que controla colisões
+void OnCollisionEnter(){
+    SendMessage("Colidiu");
+}
+
+// em outro script no mesmo GO, controlando animacao
+void Colidiu () {
+    anim.SetTrigger("Morreu");
+}
+```
 
 `GameObject GameObject.Find("nomeGO")`
 
