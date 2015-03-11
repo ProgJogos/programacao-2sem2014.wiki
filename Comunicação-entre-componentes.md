@@ -1,5 +1,7 @@
 Ao longo do desenvolvimento de um jogo, é bastante comum ter que fazer um componente se comunicar com um ou mais componentes. Existem diversas formas de estabelecer essa comunicação, cada uma com prós e contras que devem ser considerados quando de seu uso.
 
+---
+
 #### Variáveis públicas no `Inspector`
 
 Dentro de um componente (que herda de `MonoBehavior`), quando se declara uma variável pública de algum tipo é possível estabelecer o seu valor através do `Inspector`. 
@@ -25,6 +27,8 @@ void FixedUpdate() {
 **Prós:** Depois de estabelecida a conexão, é rápida e eficiente. 
 
 **Contras:** Depende da hierarquia de cada objeto. Não é editável no `Inspector`. Acopla os dois componentes de forma bastante forte, o que torna o código mais interdependente e menos flexível.
+
+---
 
 #### Mensagens
 
@@ -52,6 +56,8 @@ void Colidiu () {
 **Prós:** É bastante flexível e permite que um evento seja tratado de forma diferente por vários componentes. Diminui a relação entre componentes, deixando cada funcionalidade melhor modularizada.
 
 **Contras:** É mais lento e pode causar prejuízos de performance se usado em todos os frames de um jogo, por exemplo.
+
+---
 
 #### Encontrando `GameObject`s na cena
 
