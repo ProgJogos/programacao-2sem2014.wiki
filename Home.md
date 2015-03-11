@@ -12,9 +12,11 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A12 Animação e máquina de estados]]
-#### [[A12 Gráficos 2D]]
-
++ [[A15 Comunicação entre componentes e GOs]]
++ [[A14 Canvas e GUI]]
++ [[A13 Gráficos 3D]]
++ [[A12 Animação e máquina de estados]]
++ [[A12 Gráficos 2D]]
 + [[A11 Input]]
 + [[A10 Física]]
 + [[A09 Criando um jogo arcade]]
