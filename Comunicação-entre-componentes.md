@@ -14,7 +14,7 @@ Ao usar a função `T GetComponent<T>()` ou sua variante `T GetComponentInChildr
 
 ```csharp
 void Start() {
-    `Rigidbody rb = GetComponent<Rigidbody>()`;
+    Rigidbody rb = GetComponent<Rigidbody>();
 }
 
 void FixedUpdate() {
