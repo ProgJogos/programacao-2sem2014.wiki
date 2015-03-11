@@ -49,6 +49,18 @@ void Colidiu () {
 }
 ```
 
-`GameObject GameObject.Find("nomeGO")`
+**Prós:** É bastante flexível e permite que um evento seja tratado de forma diferente por vários componentes. Diminui a relação entre componentes, deixando cada funcionalidade melhor modularizada.
 
-`GameObject[] FindGameObjectsWithTag("nomeTag")`
+**Contras:** É mais lento e pode causar prejuízos de performance se usado em todos os frames de um jogo, por exemplo.
+
+#### Encontrando `GameObject`s na cena
+
+Na Unity é possível procurar por um `GameObject` que não está diretamente relacionado com outro utilizando funções estáticas da própria classe `GameObject`. Essas funções são bastante pesadas e devem ser usadas com cuidado.
+
+`GameObject GameObject.Find("nomeGO")`. Devolve uma referência ao `GameObject` com o nome procurado.
+
+`GameObject[] FindGameObjectsWithTag("nomeTag")`. Retorna um array com referências a todos os `GameObject`s na cena que tenham a tag. Também tem uma versão no singular.
+
+**Prós:** Permite uma busca prática entre `GameObjects` de uma cena. Pode servir para garantir referências que independem do `Inspector`.
+
+**Contras:** É bastante pesado. Não deve ser usado em todos os frames de um jogo.
