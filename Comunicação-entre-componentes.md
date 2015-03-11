@@ -10,6 +10,8 @@ Dentro de um componente (que herda de `MonoBehavior`), quando se declara uma var
 
 **Contras:** Como essa conexão depende do Ìnspector`, ela depende do usuário não alterar as variáveis. Ela é bastante frágil e não existe nenhuma checagem para garantir essa conexão. 
 
+---
+
 #### `GetComponent<T>()` e derivados
 
 Ao usar a função `T GetComponent<T>()` ou sua variante `T GetComponentInChildren<T>()`, você pode definir qual tipo de componente será recuperado. Essa operação percorre o objeto em que o componente está ou os seus objetos filhos (o caso do `GetComponentInChildren`) e retorna a primeira instância que encontrar do componente `T` em questão. Por isso, é importante não usar essa função dentro do `Update`. Exemplo de uso:
