@@ -12,7 +12,8 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-+ [[A15 Comunicação entre componentes e GOs]]
++ [[A16 Comunicação entre componentes e GOs]]
++ [[A15 Som]]
 + [[A14 Canvas e GUI]]
 + [[A13 Gráficos 3D]]
 + [[A12 Animação e máquina de estados]]
